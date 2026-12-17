@@ -1,0 +1,35 @@
+Based on the provided context, here is a summary addressing your query about **decision models** and specifically **JEV (Jev)**:
+
+### What Are Decision Models?
+Decision models in AI are specialized models designed to evaluate a given situation or state and return a structured, typed answer—such as assigning a category, scoring an option, or providing a yes/no judgment—rather than generating open-ended text [2]. They differ fundamentally from generative AI (like ChatGPT) by not creating new content but instead deciding among predefined options based on input data. For example, they can be used for spam filtering, fraud detection, and classification tasks [2].
+
+### Jev: A Decision Model
+**Jev** is a proprietary decision model developed by TypeSafe AI, released in early access on 15 September 2026 alongside a $40 million seed round led by DCVC [1][2]. It is described as the first "System One" model. Unlike standard LLMs that generate text with novelty and unpredictability, Jev delivers only structured, typed decisions (e.g., choosing an option or returning a probability score) [3][4]. 
+
+- **Key Features**: 
+  - Takes two inputs: a "state" describing the current situation and a list of multiple options. It then scores each option as the completion to the decision sentence and normalizes these scores into a structured output [5].
+  - Achieves intelligence on System One tasks comparable to existing LLMs while being **two orders of magnitude faster and more efficient** [2].
+  - Provides probabilities or yes/no answers instead of conversational text [1][4].
+
+### Decision Models vs. Generative AI
+- A decision model does not generate new content; it evaluates and decides among fixed choices [2]. 
+- This distinction is critical: while generative models (e.g., LLMs) produce paragraphs, images, or code with high novelty, decision models are structured for specific tasks like routing tickets, approving actions, or scoring drafts [6][7].
+
+### Resources & Tools
+- **Jev Model Page**: Available at https://jevmodel.org/ and via the Jev AI Playground [1].
+- **Decision Index 0.4.1**: A Hugging Face Space ranking 247 open reproductions of TypeSafe Jev's "Decision Model" by Full score, covering public benchmarks and private domain tasks [8][9].
+- **JEV Decision Model Explained (2026)**: An article on mobilions.com discussing how typed decisions work, when to use them instead of an LLM, and adding a decision layer to AI agents [10].
+
+### Summary
+Decision models like Jev are specialized for structured decision-making. They differ from generative AI by not creating new text but evaluating inputs to return specific answers or probabilities. Jev is a leading example, released in early access on 15 September 2026 and designed for speed and efficiency in tasks such as classification and routing [1][2].
+
+---
+
+**Citations**:
+- <source id="1">...Jev is a proprietary artificial intelligence model developed by TypeSafe AI... released in limited early access on 15 September 2026... [1][2]</source>
+- <source id="2">...decision models are not new. Classic machine learning has relied on them for decades... newer approaches like Jev, the first "System One" model... [2]</source>
+- <source id="3">Jev and the decision-model wave, explained — how to run one locally... [5]</source>
+- <source id="4">TL;DR · A decision model such as Jev writes a decision as a sentence to complete, scores every option as the completion, and normalises the scores into... [6]</source>
+- <source id="7">Decision Models · Jev-compatible API Inference for open‑weights decision models. For developer teams automating many small decisions: one answer per option, with probabilities... [8]</source>
+- <source id="9">JevBench — benchmark for AI decision models: state and rubric in, typed answer out... [9]</source>
+- <source id="10">Sep 25, 2026 · JEV decision model explained: how typed decisions work, when to use one instead of an LLM... [10]</source>

@@ -1,0 +1,43 @@
+# ── private life data: the vault belongs to one person, it stays local ──
+chat_history.json
+last_conversation.txt
+last_session.txt
+daily_log_*.md
+!daily_log_template.md
+REMINDERS.MD
+MEMORY.MD
+SOUL.MD
+SAMI.MD
+GENERAL.MD
+LIFESTYLE.MD
+LEARNINGS.MD
+goals.md
+plans.md
+hardware.md
+skills.md
+shopping-list.md
+research.md
+INDEX.MD
+Agenda_System.MD
+PROGRESS_SUMMARY.MD
+my_requests.txt
+projects/
+llamacpp_chat_history_example.txt
+test_agent_results.txt
+trash_001.txt
+main (copy 1).py
+SKIP IT/
+
+# ── runtime / editor / os junk ──
+__pycache__/
+*.py[cod]
+backups/
+.obsidian/
+*.kate-swp
+idle.stamp
+reload.ping
+run.log
+tmp_*
+patch_*
+.DS_Store
+Thumbs.db
